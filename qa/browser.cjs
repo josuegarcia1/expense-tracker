@@ -66,5 +66,29 @@ let browser;
  console.log('PASS responsive '+width+'px, no form overlap');
  }
  assert.deepEqual(errors,[]);console.log('PASS no browser JavaScript errors');
+
+// Secondary views, keyboard and recovery. Axe results are measured, not suppressed.
+const {AxeBuilder}=require('@axe-core/playwright');
+const out=path.join(root,'qa-evidence');await fs.mkdir(out,{recursive:true});
+const results=[];
+for(const width of [375,768,1440]){
+ await page.setViewportSize({width,height:900});
+ for(const id of Object.keys(headings)){
+  await go(id);await page.waitForTimeout(100);
+  const metrics=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,h1:document.querySelectorAll('h1').length,invalid:[...document.querySelectorAll('main input,main select')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left< -1||r.right>innerWidth+1)}).length}));
+  assert.ok(metrics.scroll<=width+1, id+' overflow '+JSON.stringify(metrics));assert.equal(metrics.h1,1);assert.equal(metrics.invalid,0);
+  if(width!==768){const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();results.push({width,id,violations:audit.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))});console.log('AXE '+width+' '+id+' '+JSON.stringify(audit.violations.map(v=>({id:v.id,nodes:v.nodes.length}))));}
+  console.log('PASS route layout '+id+' '+width);
+  if(id==='dashboard'&&(width===375||width===1440))await page.screenshot({path:path.join(out,'dashboard-'+width+'.png'),fullPage:true,animations:'disabled'});
+ }
+}
+await fs.writeFile(path.join(out,'axe.json'),JSON.stringify(results,null,2));
+await page.setViewportSize({width:390,height:844});await go('dashboard');
+await page.locator('.skip').focus();await page.keyboard.press('Enter');assert.equal(await page.evaluate(()=>document.activeElement.id),'main');
+await nav('movimientos');await page.getByRole('button',{name:'Nuevo movimiento'}).focus();await page.keyboard.press('Enter');await page.locator('dialog').waitFor();assert.ok(await page.evaluate(()=>document.querySelector('dialog').contains(document.activeElement)));await page.keyboard.press('Escape');await page.locator('dialog').waitFor({state:'hidden'});assert.equal(await page.evaluate(()=>document.activeElement.textContent.trim()),'Nuevo movimiento');console.log('PASS keyboard skip, dialog and focus restoration');
+await page.evaluate(k=>localStorage.setItem(k,'{corrupt-data'),key);await page.reload();await page.locator('.error-banner').waitFor();assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),'{corrupt-data');
+await go('configuracion');await page.getByRole('button',{name:'Descargar original y reiniciar'}).click();let backup=page.waitForEvent('download');await page.getByRole('button',{name:'Confirmar',exact:true}).click();const downloaded=await backup;assert.equal(await fs.readFile(await downloaded.path(),'utf8'),'{corrupt-data');await page.locator('dialog').waitFor({state:'hidden'});assert.equal((await state()).transactions.length,0);console.log('PASS corrupted data backup and explicit recovery');
+assert.deepEqual(errors,[]);console.log('PASS extended browser checks');
+
  await ctx.close();
 })().catch(e=>{console.error(e);process.exitCode=1}).finally(async()=>{if(browser)await browser.close();server.close()});
