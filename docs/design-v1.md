@@ -44,3 +44,6 @@ Configuración: moneda CLP informativa, preferencias, ejemplo y borrado confirma
 
 ## 6. Criterios de fidelidad
 Comparar capturas reales con la referencia aprobada a 1440 px, 768 px y 375 px; comprobar distribución, tipografía, colores, espaciado y controles. Priorizar legibilidad y alcance funcional. La estética se aprueba; la implementación y las pruebas aún no existen.
+
+## 7. Experiencia de producto real (instrucción del propietario)
+La interfaz de todos los proyectos del portafolio debe transmitir una experiencia de aplicación real incluso si el usuario importa información ficticia. No mostrar banners de prueba, sufijos de ejemplo en movimientos generados ni textos internos de desarrollo. La información de procedencia del historial se mantiene discretamente en Configuración y en la confirmación de importación. Las funcionalidades, validaciones y cálculos son reales. No importar datos sin autorización ni mezclar silenciosamente datos ficticios y reales. Los nombres de registros antiguos de ejemplo se adaptan únicamente para presentación; no se reescribe el almacenamiento al abrir la app. El CSV exporta las descripciones almacenadas, sin transformarlas salvo el escape de seguridad. Los textos que el usuario haya escrito no se eliminan globalmente.

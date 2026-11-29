@@ -29,7 +29,7 @@ Usuario individual sin cuenta. Aplicación accesible mediante navegador de escri
 - Fecha de movimiento en formato YYYY-MM-DD, tratada como día calendario local, sin desplazamientos UTC. No aceptar fechas inválidas. Se permiten fechas futuras con carácter de registro, sin proyección.
 - IDs únicos estables; categoría debe corresponder al tipo. Al editar el tipo, exigir selección de categoría compatible.
 - No eliminar categorías utilizadas ni generar transacciones huérfanas.
-- Datos simulados claramente identificados; cargar ejemplo solo con confirmación y sin duplicación o sustitución silenciosa de registros existentes.
+- Datos ficticios identificados en Configuración y confirmación de importación, sin banners de prueba en vistas operativas; cargar ejemplo solo con confirmación y sin duplicación o sustitución silenciosa de registros existentes.
 - Mostrar CLP con Intl.NumberFormat es-CL. No conversión, cotizaciones, multimoneda ni cambio de unidad de importes en esta versión.
 - Mostrar descripciones de usuario como texto, sin HTML ejecutable.
 - LocalStorage no es copia de seguridad ni almacenamiento cifrado; no almacenar claves, tarjetas, credenciales o datos bancarios. No prometer sincronización entre dispositivos.
