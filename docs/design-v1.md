@@ -50,3 +50,6 @@ La interfaz de todos los proyectos del portafolio debe transmitir una experienci
 
 ## 8. Escala móvil estable (instrucción del propietario)
 Evitar zoom automático al enfocar campos de formulario y zoom por doble toque. Mantener viewport width=device-width, initial-scale=1, inputs/selects/textarea de al menos 16 px en pantallas táctiles y móviles, touch-action: manipulation y ajuste tipográfico estable. Conservar ampliación voluntaria por pellizco como mecanismo de accesibilidad; no bloquearla mediante user-scalable=no. Validar en Safari iOS real, incluidos formularios del dashboard, movimientos, filtros y diálogos. No confundir el soporte CSS con una prueba de dispositivo.
+
+## 9. Formularios adaptables al ancho disponible
+Fecha y Categoría no deben superponerse. Rejillas con minmax(0,1fr), controles limitados al ancho de su celda y disposición vertical en móvil y contenedores de formulario estrechos (hasta 360 px). Fecha nativa iOS con ancho controlado; mantener selector de fecha y tamaño de texto de 16 px. Revisar también filtros y diálogos. No se recortan valores ni se ocultan campos para corregir el defecto.
