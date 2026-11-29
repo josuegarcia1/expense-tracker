@@ -5,7 +5,7 @@ P01 — Aplicación web de control de gastos personales.
 HTML5, CSS3, JavaScript ES Modules, Vite, Chart.js y LocalStorage. Moneda CLP. Sin backend ni cuenta.
 
 ## Estado
-Alcance, diseño y arquitectura aprobados. V0.2 desplegada para revisión. Diseño inicial aceptado por el propietario; diez pruebas de dominio superadas, lockfile real y npm ci verificados, auditoría npm sin vulnerabilidades reportadas. Pendientes: pruebas interactivas, responsive, accesibilidad y Lighthouse. No se declara finalizada.
+Alcance, diseño y arquitectura aprobados. V0.2 en aceptación final: doce pruebas de dominio y auditoría Chromium de flujos principales y seis anchos superadas. Build reproducible, npm audit sin vulnerabilidades reportadas. Pendientes: Safari iOS real, auditoría integral de accesibilidad, teclado, Lighthouse y aceptación de cierre.
 
 [Demo de desarrollo](https://expense-tracker-five-cyan-82.vercel.app)
 
@@ -27,5 +27,6 @@ npm run build
 - [Arquitectura](docs/architecture-v1.md)
 - [Validación inicial V0.1](docs/validation-v0.1.md)
 - [Consolidación V0.2](docs/validation-v0.2.md)
+- [Aceptación funcional y responsive](docs/acceptance-v0.2.md)
 
 MIT.
