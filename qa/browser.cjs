@@ -79,7 +79,7 @@ for(const width of [375,768,1440]){
   assert.ok(metrics.scroll<=width+1, id+' overflow '+JSON.stringify(metrics));assert.equal(metrics.h1,1);assert.equal(metrics.invalid,0);
   if(width!==768){const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();results.push({width,id,violations:audit.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))});console.log('AXE '+width+' '+id+' '+JSON.stringify(audit.violations.map(v=>({id:v.id,nodes:v.nodes.length}))));}
   console.log('PASS route layout '+id+' '+width);
-  if(id==='dashboard'&&(width===375||width===1440))await page.screenshot({path:path.join(out,'dashboard-'+width+'.png'),fullPage:true,animations:'disabled'});
+  if(id==='dashboard'&&(width===375||width===1440)){await page.evaluate(()=>scrollTo(0,0));await page.waitForTimeout(150);const shot=await page.screenshot({type:'jpeg',quality:82,fullPage:false,animations:'disabled'});const encoded=shot.toString('base64');const parts=encoded.match(/.{1,16000}/g);for(let i=0;i<parts.length;i++)await fs.writeFile(path.join(out,'dashboard-'+width+'-'+i+'.txt'),parts[i]);await fs.writeFile(path.join(out,'dashboard-'+width+'.json'),JSON.stringify({parts:parts.length,bytes:shot.length,sha256:require('node:crypto').createHash('sha256').update(shot).digest('hex')}));}
  }
 }
 await fs.writeFile(path.join(out,'axe.json'),JSON.stringify(results,null,2));
