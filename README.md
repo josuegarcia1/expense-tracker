@@ -2,24 +2,23 @@
 
 P01 — Aplicación web de control de gastos personales.
 
-## Objetivo
-
-Registrar ingresos y gastos, consultar balances, analizar estadísticas y exportar movimientos mediante una aplicación local-first, sin servidor ni cuenta de usuario.
-
-## Stack propuesto
-
-HTML5, CSS3, JavaScript ES Modules, Vite, Chart.js y LocalStorage. GitHub y Vercel para control de versiones y despliegue estático.
+HTML5, CSS3, JavaScript ES Modules, Vite, Chart.js y LocalStorage. Moneda CLP. Sin backend ni cuenta.
 
 ## Estado
+Alcance, diseño y arquitectura aprobados. Primera implementación funcional en desarrollo; pruebas y build pendientes de ejecución. No se declara finalizada.
 
-Planificación: repositorio verificado, alcance y referencia visual UX/UI V1.0 aprobados por el propietario. Arquitectura técnica propuesta para aprobación; código y despliegue pendientes. No hay aplicación disponible todavía.
+## Desarrollo local
+Node.js 22 (>=22.12). Generar lockfile mediante npm install en la primera validación; después usar npm ci.
+```sh
+npm install
+npm run dev
+npm test
+npm run build
+```
 
 ## Documentación
-
-- [Alcance funcional V1.0](docs/scope-v1.md)
-- [Diseño UX/UI V1.0](docs/design-v1.md)
-- [Arquitectura técnica V1.0](docs/architecture-v1.md)
-
-## Licencia
+- [Alcance](docs/scope-v1.md)
+- [Diseño](docs/design-v1.md)
+- [Arquitectura](docs/architecture-v1.md)
 
 MIT.
