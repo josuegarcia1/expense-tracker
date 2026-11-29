@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "performance": 75,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": {
+    "first-contentful-paint": {
+      "score": 0.25,
+      "title": "First Contentful Paint",
+      "displayValue": "2.1 s"
+    },
+    "largest-contentful-paint": {
+      "score": 0.49,
+      "title": "Largest Contentful Paint",
+      "displayValue": "2.4 s"
+    },
+    "speed-index": {
+      "score": 0.57,
+      "title": "Speed Index",
+      "displayValue": "2.1 s"
+    },
+    "interactive": {
+      "score": 0.9,
+      "title": "Time to Interactive",
+      "displayValue": "2.4 s"
+    },
+    "largest-contentful-paint-element": {
+      "score": 0,
+      "title": "Largest Contentful Paint element",
+      "displayValue": "2,410 ms"
+    },
+    "meta-viewport": {
+      "score": 0,
+      "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5."
+    },
+    "uses-long-cache-ttl": {
+      "score": 0.5,
+      "title": "Serve static assets with an efficient cache policy",
+      "displayValue": "5 resources found"
+    },
+    "render-blocking-resources": {
+      "score": 0,
+      "title": "Eliminate render-blocking resources",
+      "displayValue": "Est savings of 150 ms"
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 116 KiB"
+    },
+    "uses-text-compression": {
+      "score": 0,
+      "title": "Enable text compression",
+      "displayValue": "Est savings of 160 KiB"
+    },
+    "cache-insight": {
+      "score": 0,
+      "title": "Use efficient cache lifetimes",
+      "displayValue": "Est savings of 245 KiB"
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree"
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render blocking requests",
+      "displayValue": "Est savings of 150 ms"
+    }
+  }
+}

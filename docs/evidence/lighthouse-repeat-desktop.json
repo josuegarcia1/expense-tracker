@@ -1,0 +1,29 @@
+{
+  "scores": {
+    "performance": 0,
+    "accessibility": 94,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audits": {
+    "meta-viewport": {
+      "score": 0,
+      "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5."
+    },
+    "uses-long-cache-ttl": {
+      "score": 0.5,
+      "title": "Serve static assets with an efficient cache policy",
+      "displayValue": "5 resources found"
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 116 KiB"
+    },
+    "uses-text-compression": {
+      "score": 0,
+      "title": "Enable text compression",
+      "displayValue": "Est savings of 160 KiB"
+    }
+  }
+}

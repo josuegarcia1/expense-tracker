@@ -1,12 +1,3 @@
-# Browser QA
+# Auditoría de navegador
 
-Run against compiled static assets with an isolated Chromium/Playwright environment. No QA dependencies in the production package or lockfile.
-
-```sh
-npm ci
-npm run build
-npm install --prefix /tmp/p01-qa --no-save playwright-core@1.56.1 @sparticuz/chromium@141.0.0
-NODE_PATH=/tmp/p01-qa/node_modules node qa/browser.cjs
-```
-
-Chromium Linux emulation does not substitute for Safari on real iOS. Tests use isolated browser storage; no actual financial records or live user data are modified.
+En Linux compatible con Chromium, ejecutar `npm ci` y `sh qa/run-preview.sh`. Instala dependencias QA aisladas en /tmp/p01-qa y sirve dist localmente. Genera capturas codificadas e informes en dist/qa-evidence; no usar este build como producción. El build de producción ejecuta únicamente npm test, npm run build y npm audit. No sustituye Safari real ni métricas de campo.
