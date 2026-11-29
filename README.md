@@ -10,7 +10,7 @@ Alcance, diseño y arquitectura aprobados. V0.2 desplegada para revisión. Dise�
 [Demo de desarrollo](https://expense-tracker-five-cyan-82.vercel.app)
 
 ## Criterio UX
-La experiencia operativa debe ser la de una aplicación real, incluso con un historial de ejemplo. La procedencia se informa en Configuración, sin etiquetas de prueba en dashboard o movimientos. Escala móvil estable: controles de 16 px, sin zoom automático de foco ni doble toque previsto; ampliación voluntaria accesible conservada.
+La experiencia operativa debe ser la de una aplicación real, incluso con un historial de ejemplo. La procedencia se informa en Configuración, sin etiquetas de prueba en dashboard o movimientos. Escala móvil fija solicitada por el propietario: controles de 16 px y bloqueo previsto de pellizco, doble toque y zoom de foco dentro de la app; validación iOS pendiente. Esta decisión limita la ampliación accesible.
 
 ## Desarrollo local
 Node.js 22 (>=22.12). Dependencias fijadas en package-lock.json; usar npm ci.
