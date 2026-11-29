@@ -25,8 +25,43 @@ html{touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100
 
 /* Preserve pan/scroll while disallowing touchscreen pinch and double-tap zoom. */
 html,body,#app,dialog,button,a,summary,input,select,textarea,canvas{touch-action:pan-x pan-y}
-.mobile-brand{display:flex;align-items:center;gap:8px;min-width:0;color:#20311f;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(23px,6.4vw,30px);line-height:1.15;letter-spacing:-.035em}
-.mobile-brand img{width:30px;height:30px;flex:none}
+.mobile-brand{display:flex;align-items:center;gap:7px;min-width:0;color:#20311f;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:20px;line-height:1.2;letter-spacing:-.025em}
+.mobile-brand img{width:25px;height:25px;flex:none}
 .mobile-brand span{min-width:0;overflow-wrap:normal}
-@media(max-width:900px){.mobile-header{gap:12px;min-height:62px;padding:8px 0}.mobile-header .mobile-toggle{flex:none;font-size:14px}.sidebar{top:72px;height:calc(100dvh - 72px)}}
-@media(max-width:360px){.mobile-brand{font-size:22px;gap:5px}.mobile-brand img{width:24px;height:24px}.mobile-header{gap:8px}.mobile-header .mobile-toggle{padding-inline:9px}}
+@media(max-width:900px){.mobile-header{gap:10px;min-height:54px;padding:5px 0;margin-bottom:16px}.mobile-header .mobile-toggle{flex:none;font-size:13px;padding:7px 10px}.sidebar{top:66px;height:calc(100dvh - 66px)}}
+@media(max-width:360px){.mobile-brand{font-size:18px;gap:5px}.mobile-brand img{width:23px;height:23px}.mobile-header{gap:8px}.mobile-header .mobile-toggle{padding-inline:9px}}
+
+/* Product typography: section hierarchy, not viewport-driven oversized headings. */
+@media(max-width:900px){
+ h1{font-size:30px;line-height:1.18;letter-spacing:-.03em}
+ h2{font-size:21px;line-height:1.24;letter-spacing:-.02em}
+}
+@media(max-width:560px){
+ h1{font-size:24px;line-height:1.2;letter-spacing:-.025em}
+ h2{font-size:18px;line-height:1.25;letter-spacing:-.015em}
+ .eyebrow{font-size:10px;letter-spacing:.15em;margin-bottom:5px}
+ .subtitle{font-size:13px;line-height:1.45;margin-top:5px}
+ .page-heading{gap:12px;margin-bottom:14px}
+ .period-select{gap:5px}
+ .period-select small{font-size:12px}
+ .card{padding:12px;gap:12px}
+ .card-heading{gap:8px;align-items:flex-start}
+ .card-heading p{font-size:12px;line-height:1.4;margin-top:3px}
+ .card-icon{width:27px;height:27px}
+ .card-icon svg{width:22px;height:22px}
+ .balance-card{padding:10px;gap:8px}
+ .balance-hero{padding:14px;min-height:142px;gap:9px}
+ .balance-value{font-size:30px;line-height:1.15}
+ .mini-grid{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mini-card{padding:10px;grid-template-columns:20px minmax(0,1fr);gap:5px}
+ .mini-card svg{width:18px;height:18px}
+ .mini-card span{font-size:13px}
+ .mini-card strong,.saving-value{font-size:21px;line-height:1.2}
+ .soft-label{font-size:11px}
+ .field{font-size:13px}
+ .transaction-form{gap:12px}
+ .legend-row{font-size:12px}
+ .legend-row strong{font-size:12px}
+ .transaction-name{font-size:14px}
+ .transaction-name small{font-size:12px}
+}
