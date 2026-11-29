@@ -1,6 +1,6 @@
 # P01 — Arquitectura técnica V1.0
 
-Estado: propuesta para aprobación. Sin código ni dependencias instaladas.
+Estado: aprobado por el propietario el 29 de noviembre de 2026. Implementación iniciada.
 
 ## Stack
 HTML5 semántico, CSS3, JavaScript ES Modules, Vite (build estático), Chart.js, Web Storage API, Intl y APIs nativas del navegador. Node.js 22.x compatible con las versiones por seleccionar. npm lockfile generado con instalación real. Node test runner para pruebas de reglas puras y persistencia con adaptador simulado. Sin React, backend, router externo, base de datos ni IA en la app.

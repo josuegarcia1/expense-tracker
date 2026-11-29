@@ -1,0 +1,4 @@
+import {localDay} from '../../shared/utils/format.js';
+export function totals(rows){let income=0,expense=0;for(const t of rows){if(t.type==='income')income+=t.amount;else expense+=t.amount}return {income,expense,balance:income-expense}}
+export function byCategory(rows,categories){return categories.filter(c=>c.type==='expense').map(c=>({...c,total:rows.filter(t=>t.type==='expense'&&t.categoryId===c.id).reduce((n,t)=>n+t.amount,0)})).filter(c=>c.total>0).sort((a,b)=>b.total-a.total)}
+export function monthly(rows,end=new Date(),count=6){return Array.from({length:count},(_,i)=>{const d=new Date(end.getFullYear(),end.getMonth()-count+1+i,1);const prefix=localDay(d).slice(0,7);return {key:prefix,label:new Intl.DateTimeFormat('es-CL',{month:'short',year:'2-digit'}).format(d),...totals(rows.filter(t=>t.date.startsWith(prefix)))}})}
