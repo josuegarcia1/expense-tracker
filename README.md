@@ -12,11 +12,13 @@ HTML5, CSS3, JavaScript ES Modules, Vite, Chart.js y LocalStorage. GitHub y Verc
 
 ## Estado
 
-Planificación: repositorio verificado y alcance funcional V1.0 preparado para revisión. Diseño UX/UI, arquitectura detallada, código y despliegue pendientes. No hay aplicación disponible todavía.
+Planificación: repositorio verificado, alcance y referencia visual UX/UI V1.0 aprobados por el propietario. Arquitectura técnica propuesta para aprobación; código y despliegue pendientes. No hay aplicación disponible todavía.
 
 ## Documentación
 
 - [Alcance funcional V1.0](docs/scope-v1.md)
+- [Diseño UX/UI V1.0](docs/design-v1.md)
+- [Arquitectura técnica V1.0](docs/architecture-v1.md)
 
 ## Licencia
 

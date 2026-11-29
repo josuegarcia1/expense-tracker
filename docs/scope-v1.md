@@ -1,6 +1,6 @@
 # P01 — Expense Tracker | Alcance funcional V1.0
 
-Estado: propuesta para aprobación. Fecha: 29 de noviembre de 2026.
+Estado: aprobado por el propietario. Fecha: 29 de noviembre de 2026.
 Repositorio: josuegarcia1/expense-tracker. Rama principal: master.
 P00 cerrado funcionalmente; P01 único proyecto activo.
 
@@ -8,7 +8,7 @@ P00 cerrado funcionalmente; P01 único proyecto activo.
 Construir una aplicación web funcional de finanzas personales con JavaScript sin framework de interfaz, que permita registrar y analizar ingresos y gastos. Mostrar competencias de lógica de negocio, DOM, eventos, módulos ES, validación, persistencia, visualización de datos, diseño responsive y pruebas. Interfaz en español, CLP como moneda inicial y única en V1.0.
 
 ## 2. Usuarios y experiencia
-Usuario individual sin cuenta. Aplicación accesible mediante navegador de escritorio, tablet y móvil. Inicio directo al dashboard, registro rápido de movimientos y navegación consistente. Tema claro profesional; identidad, distribución, prototipos y accesibilidad visual pendientes de aprobación. No usar datos financieros reales en las demos. Estado inicial vacío con explicación y opción explícita de cargar datos simulados.
+Usuario individual sin cuenta. Aplicación accesible mediante navegador de escritorio, tablet y móvil. Inicio directo al dashboard, registro rápido de movimientos y navegación consistente. Tema claro profesional; identidad y distribución del prototipo seleccionadas y aprobadas; criterios de accesibilidad pendientes de implementación y prueba. No usar datos financieros reales en las demos. Estado inicial vacío con explicación y opción explícita de cargar datos simulados.
 
 ## 3. Módulos y alcance
 
@@ -61,8 +61,8 @@ Integraciones bancarias, pagos, datos de terceros, multiusuario, sincronización
 
 ## 9. Orden de trabajo
 1. Repositorio — verificado.
-2. Alcance — propuesta V1.0 para aprobación.
-3. Diseño UX/UI — generar alternativas visuales y seleccionar referencia.
+2. Alcance — V1.0 aprobado.
+3. Diseño UX/UI — referencia seleccionada y aprobada; véase docs/design-v1.md.
 4. Arquitectura técnica — especificación y dependencias.
 5. Implementación por módulos.
 6. Pruebas.
