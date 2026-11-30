@@ -28,7 +28,7 @@ npm run build
 Para reproducir las pruebas de navegador y Lighthouse en Linux, consultar [QA](qa/README.md). Las dependencias de auditoría no forman parte de la aplicación de producción.
 
 ## Calidad y estado
-V0.2 operativa y aprobada en diseño y flujos principales por el propietario. 12/12 pruebas Node; flujos Playwright y 18 combinaciones de rutas/anchos superados, incluidos teclado básico y recuperación de datos. Auditoría npm de producción: 0 vulnerabilidades reportadas. Axe identificó el bloqueo de zoom como único tipo de infracción en los casos analizados; no se declara conformidad WCAG. Lighthouse: accesibilidad 94, buenas prácticas 100 y SEO 100, rendimiento no reproducible en el entorno de build. Pendientes: validación Safari real, medición de rendimiento reproducible y aceptación de cierre V1.0.
+V1.0 — cerrado funcionalmente y aceptado por el propietario el 30 de noviembre de 2026. La entrega corresponde a la compilación funcional V0.2 validada, sin cambios de código. 12/12 pruebas Node; flujos Playwright y 18 combinaciones de rutas/anchos superados, incluidos teclado básico y recuperación de datos. Auditoría npm de producción: 0 vulnerabilidades reportadas. Axe identificó el bloqueo de zoom como único tipo de infracción en los casos analizados; no se declara conformidad WCAG. Lighthouse: accesibilidad 94, buenas prácticas 100 y SEO 100, rendimiento no reproducible en el entorno de build. Pendientes de mantenimiento aceptados: validación Safari real y medición de rendimiento reproducible.
 
 ## Privacidad y experiencia
 No hay sincronización ni almacenamiento remoto de movimientos. El almacenamiento local no es copia de seguridad. El usuario puede importar un historial ficticio explícitamente desde Configuración, sin etiquetas de prueba en las vistas operativas. La escala móvil fija fue solicitada por el propietario y limita la ampliación accesible.
@@ -41,5 +41,6 @@ No hay sincronización ni almacenamiento remoto de movimientos. El almacenamient
 - [Consolidación](docs/validation-v0.2.md)
 - [Aceptación funcional](docs/acceptance-v0.2.md)
 - [Auditoría final](docs/quality-final-v0.2.md)
+- [Acta de cierre V1.0](docs/closure-v1.md)
 
 MIT.
